@@ -51,8 +51,8 @@ https://startwave.io/terms.html.
 - **How a listed person gets removed:** anyone can take down their public page at https://startwave.io/remove, or
   write to joe@startwave.io to see, correct or delete what Startwave holds about them. A minimal record of the request
   is kept so they are not added back.
-- **How opt-outs are honoured:** every campaign email names the sender's business and postal address and ends with a
-  line saying how to opt out (as the US CAN-SPAM Act requires): reply "stop", "unsubscribe" or "remove me". Each opt-out
+- **How opt-outs are honoured:** every campaign email names the sender's business and ends with a line saying how to
+  opt out: reply "stop", "unsubscribe" or "remove me". Each opt-out
   is recorded automatically on the workspace's suppression list, which only grows: unsubscribed and suppressed contacts
   are skipped, so an opted-out address is never emailed again by that workspace, even if it is imported again.
   Bounces and complaints are recorded and skipped the same way. A person can also write to joe@startwave.io to opt
