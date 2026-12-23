@@ -12,16 +12,8 @@ and reply tracking into your chat:
 
 ## Install
 
-Claude Code:
-
-```sh
-claude plugin install startwave --marketplace https://startwave.io/plugin/marketplace.json
-```
-
-Then run `/mcp`, pick the Startwave server and choose Authenticate; your browser opens to sign in.
-
-Claude (web and desktop) and Cowork: download https://startwave.io/plugin/startwave.zip, then open Customize,
-Plugins, Add, Upload plugin, and choose the file.
+Install Startwave from the plugin directory in Claude, Claude Code or Cowork. Then sign in to Startwave in your browser
+when your tool asks; there is no key to paste. Other tools: https://startwave.io/products/tools
 
 ## Use
 
