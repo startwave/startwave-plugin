@@ -13,7 +13,7 @@ and reply tracking into your chat:
 ## Install
 
 Install Startwave from the plugin directory in Claude, Claude Code or Cowork. Then sign in to Startwave in your browser
-when your tool asks; there is no key to paste. Other tools: https://startwave.io/products/tools
+when your tool asks; there is no key to paste. Other tools: https://startwave.io/products/tools/
 
 ## Use
 
@@ -55,5 +55,5 @@ https://startwave.io/terms.html.
 Full details: https://startwave.io/privacy.html (sections "People in Startwave's business data" and "People who
 receive Startwave email").
 
-Steps for every tool: https://startwave.io/products/tools. Help: https://startwave.io/support.html or
+Steps for every tool: https://startwave.io/products/tools/. Help: https://startwave.io/support.html or
 support@startwave.io.

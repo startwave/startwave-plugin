@@ -5,7 +5,7 @@ license: Proprietary. Terms at https://startwave.io/terms.html
 compatibility: Needs the Startwave MCP server (https://api.startwave.io/mcp, browser sign-in), the plugin's own connector.
 metadata:
   author: Startwave
-  homepage: https://startwave.io/products/tools
+  homepage: https://startwave.io/products/tools/
 ---
 
 # Startwave
