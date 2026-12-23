@@ -5,8 +5,8 @@ MCP server is better when it is available: the person signs in in their browser 
 
 - **Base URL:** `https://api.startwave.io`. The customer API is under `/v1`.
 - **Key:** a workspace owner makes one in the app, under Settings, then API keys, and chooses its permissions. Never
-  ask the person to paste a key into a chat, and never put one in a web page's script. Read it from the environment,
-  such as `STARTWAVE_API_KEY`.
+  ask the person to paste a key into a chat, never read one from their machine, and never put one in a web page's
+  script: the person's own program supplies it from its own settings. In examples, write `YOUR_API_KEY`.
 - **Headers:** `Authorization: Bearer <key>` on every request; `Content-Type: application/json` with a body; and on
   every POST, PUT, PATCH and DELETE an `Idempotency-Key` (a new UUID per change, the same one only to retry that
   change).
@@ -24,5 +24,5 @@ MCP server is better when it is available: the person signs in in their browser 
 A first request:
 
 ```sh
-curl -s https://api.startwave.io/v1/guide?topic=start -H "Authorization: Bearer $STARTWAVE_API_KEY"
+curl -s https://api.startwave.io/v1/guide?topic=start -H "Authorization: Bearer YOUR_API_KEY"
 ```
