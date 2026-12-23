@@ -23,7 +23,7 @@ Your tool may show them with a prefix, such as `mcp__startwave__startwave_status
 | Tool | Does | Changes anything |
 |---|---|---|
 | `startwave_status` | Emails a day, what was sent today, the balance, every campaign and the next step | No |
-| `startwave_guide` | The exact calls and rules for one topic: `start`, `sending`, `schedule`, `people`, `signals`, `campaign`, `emails`, `launch`, `replies`, `money` | No |
+| `startwave_guide` | The exact calls and rules for one topic: `start`, `sending`, `schedule`, `people`, `export`, `signals`, `campaign`, `emails`, `launch`, `replies`, `money` | No |
 | `startwave_read_api` | Who you are signed in as and every route; `route` gives one route's inputs, `query` finds routes by words | No |
 | `startwave_get_api` | Runs one GET route as the person: `path`, `query` | No |
 | `startwave_call_api` | Runs one POST, PUT, PATCH or DELETE route as the person: `method`, `path`, `query`, `body`, `idempotency_key` | Yes |
@@ -70,8 +70,8 @@ you have read it back.
 - A Search sample spends up to $25 of Compute. A build spends at most the `max_charge_micros` you send, and nothing
   above it. Ask the person for that number.
 - With no balance, campaigns wait and go on by themselves once the balance is added.
-- Adding funds is done in the Startwave app, as are cards and automatic top-up (Settings, then Billing). The tools
-  cannot change them; when the balance runs short, say so and where the person adds to it.
+- A workspace owner adds funds in the Startwave app (Settings, then Balance & usage); cards and automatic top-up are
+  under Settings, then Payment. The tools cannot change them; when the balance runs short, say so and who adds to it.
 
 ## The usual jobs
 

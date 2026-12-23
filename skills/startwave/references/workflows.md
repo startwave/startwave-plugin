@@ -19,7 +19,8 @@ building spend Compute, so ask first. Search needs the workspace owner's role.
 
 1. Ask the person who they want, in their words: role, kind of company, market, size, and any signal. Send those words
    as they are: `POST /v1/search-agent/runs` with `{"prompt": "..."}`.
-2. Poll `GET /v1/search-agent/runs/{id}` until the criteria are ready. Read every criterion back to the person in
+2. Poll `GET /v1/search-agent/runs/{id}` until the criteria are ready. They are in `review.criteria` on
+   `GET /v1/search-agent/commands/{id}`, with the run's `latest_command.id`. Read every criterion back to the person in
    plain words, including what Search says it cannot check.
 3. If Search asks a question, put it to the person and send their answer with
    `POST /v1/search-agent/runs/{id}/messages`. Change criteria the same way, in words.
@@ -63,6 +64,7 @@ signal until its criteria say it can. Topic `signals` has the exact calls, inclu
 
 - Lists: `GET /v1/lists`, one List `GET /v1/lists/{id}`, its people `GET /v1/lists/{id}/members`.
 - Make one or change who is in it: `POST /v1/lists`, `POST /v1/lists/{id}/membership-changes` (operator role).
+- Export a file (topic `export`): people you unlocked go by their record ids, `resource` `contacts`, not by search ids.
 - Export a List as a file: `POST /v1/data-jobs` with `kind: export` and a `list` scope. An export can buy contacts the
   workspace does not own yet: send `"prepare": true` first, read the quote on `GET /v1/data-jobs/{id}`, ask the
   person, then `POST /v1/data-jobs/{id}/confirm`. Download with `GET /v1/data-jobs/{id}/download`.
@@ -75,14 +77,17 @@ signal until its criteria say it can. Topic `signals` has the exact calls, inclu
 2. `POST /v1/campaigns/check` with the full body lists every problem at once. Fix them all, then
    `POST /v1/campaigns` creates the draft. It sends nothing.
 3. `POST /v1/campaign-launches/rehearse` sends and charges nothing: show the person `ready`, the problems, when the
-   first email could go, what it costs and the first people's emails as they would read.
+   first email could go, the cost (`total_cost_micros`), what Search spends beside it (`search_note`) and the first
+   people's emails as they would read. A campaign fed by a List may have no emails to show yet: show its wording.
 4. On their yes: `POST /v1/campaign-launches`. `first_send_at` can be the next business day; the launch still worked.
 5. Add people later with `POST /v1/campaigns/{id}/recipients`: each new person gets the first email in the next
    sending window, and nobody is emailed twice.
 6. Pause: `POST /v1/campaigns/{id}/pause`. Resume by launching it again (ask first).
 
 Emails a day is one number for the whole workspace (topic `sending`): read `GET /v1/sending/target`, change it with
-`PUT /v1/sending/target` and its revision. It is never a purchase, but raising it spends faster, so ask first.
+`PUT /v1/sending/target` and its revision. It is never a purchase, but raising it spends faster, so ask first. The
+answer has two numbers, `daily` (saved) and `daily_sends` (what goes now): when they differ, tell the person both, and
+why, from `notice`.
 
 ## Replies and results
 
