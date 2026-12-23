@@ -81,7 +81,7 @@ Exact calls are in the guide; the flows, with what to show and when to ask, are 
 - **Find people for a described audience:** Search (`POST /v1/search-agent/runs`). It makes a List from the first
   message. Read the criteria back, take the sample, then build or connect the List to a campaign.
 - **Signals:** a signal is something that changed (a new role, a new round, a post). Put it in the Search words with
-  the role and the market; Search checks each person from the evidence and says what it cannot check.
+  the role and the market; Search finds the people who match and says what it cannot check.
 - **Lookalikes:** upload a table of the best customers or the companies that replied, then ask Search for companies
   like those in the file.
 - **Lists and exports:** read Lists and their members; an export may buy contacts, so prepare it and read its quote

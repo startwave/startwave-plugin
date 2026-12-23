@@ -48,9 +48,9 @@ Topic `people` has the exact bodies.
 
 A signal is a moment that makes an email worth sending: a new role, a new funding round, a post about the topic, or a
 company's number of locations. Write it into the Search words with the role and the market, for example "VPs of Sales
-at US software companies who started their role in the last 90 days". Search checks each person from the evidence and
-records it. Take the sample and show the person the evidence before building. Do not promise that Search can check a
-signal until its criteria say it can. Topic `signals` has the exact calls, including picking signals in the review.
+at US software companies who started their role in the last 90 days". Search finds the people who
+match in the data it has. Take the sample and show the person the evidence before building. Do not promise that Search
+can check a signal until its criteria say it can. Topic `signals` has the exact calls, including picking signals in the review.
 
 ## Lookalikes
 
