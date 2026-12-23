@@ -1,0 +1,30 @@
+{
+  "name": "startwave",
+  "version": "1.0.0+4898fddc3375",
+  "displayName": "Startwave",
+  "description": "Find people and companies, build Lists, write and launch email campaigns and read replies from your chat. Connects Startwave's server (browser sign-in, no key) and adds the Startwave skill.",
+  "author": {
+    "name": "Startwave",
+    "url": "https://startwave.io"
+  },
+  "homepage": "https://startwave.io/products/tools",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "startwave",
+    "prospecting",
+    "lead generation",
+    "email campaigns",
+    "b2b data",
+    "mcp"
+  ],
+  "network": {
+    "hosts": [
+      "api.startwave.io"
+    ]
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://startwave.io/products/tools",
+  "supportUrl": "https://startwave.io/support.html",
+  "privacyPolicyUrl": "https://startwave.io/privacy.html",
+  "termsOfServiceUrl": "https://startwave.io/terms.html"
+}

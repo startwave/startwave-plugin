@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "startwave": {
+      "type": "http",
+      "url": "https://api.startwave.io/mcp"
+    }
+  }
+}
