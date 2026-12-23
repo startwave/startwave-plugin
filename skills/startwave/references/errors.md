@@ -23,6 +23,7 @@ same request later), Startwave (it is told), or nobody.
 | 401 (any) | The sign-in or key is no longer good | Ask the person to sign in to Startwave again in their tool, or to make a new key |
 | 403 `owner_required`, `operator_required` | The person's role cannot do this (member < operator < owner) | Tell them; an owner of the workspace can do it or change their role |
 | 403 `tool_sign_in_only` | Only the person can do this, in the app | Point them to the app: API keys, connected tools, switching workspace, members |
+| 403 `tool_app_only` | Adding funds, cards and automatic top-up are done in the Startwave app | Tell the person: Settings, then Billing. Never try another way |
 | 403 `api_scope_required` | The key lacks a permission | `error.details.required_scopes` names it; the owner changes the key's permissions in Settings |
 | 404 `route_unknown` | Not a route a tool may call | `startwave_read_api` lists the real ones |
 | 409 `revision_conflict` | It changed since you read it | Read it again and send the current revision |

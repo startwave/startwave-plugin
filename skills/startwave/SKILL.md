@@ -52,7 +52,6 @@ the amount, even when an earlier step was approved:
   as it is sent).
 - Raising the emails a day, or a campaign's own daily number.
 - Sending a reply from the Inbox.
-- Anything on Billing: top-ups, cards, automatic top-up.
 
 Free, and fine without asking: `startwave_status`, the guide, any GET, the free people and company search
 (`POST /v1/search`, `POST /v1/search/count`), `POST /v1/campaigns/check`, `POST /v1/campaign-launches/rehearse` and
@@ -71,6 +70,8 @@ you have read it back.
 - A Search sample spends up to $25 of Compute. A build spends at most the `max_charge_micros` you send, and nothing
   above it. Ask the person for that number.
 - With no balance, campaigns wait and go on by themselves once the balance is added.
+- Adding funds is done in the Startwave app, as are cards and automatic top-up (Settings, then Billing). The tools
+  cannot change them; when the balance runs short, say so and where the person adds to it.
 
 ## The usual jobs
 
@@ -99,6 +100,7 @@ send it again only when the fix is yours to make. The common ones, and the retry
 - `403 owner_required` or `operator_required`: the person's role cannot do this. Say so; an owner can.
 - `403 tool_sign_in_only`: only the person can do this, in the app (API keys, connected tools, workspaces, who has
   access).
+- `403 tool_app_only`: adding funds, cards and automatic top-up are done in the Startwave app, never from a tool.
 - `409 launch_refused`: `error.details.problems` lists every problem and its fix; nothing started.
 - `429`: wait the `Retry-After` seconds, then send the same request.
 - A lost answer or a timeout on a change: send it again with the same `idempotency_key`. It is never done twice.
