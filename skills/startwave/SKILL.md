@@ -10,9 +10,10 @@ metadata:
 
 # Startwave
 
-Startwave finds people and companies, writes emails, sends campaigns and works the replies. You act as the signed-in
-person, with their role and their balance. Work the way the app does: read where things stand, learn the exact calls
-for the task, show the person what will happen and what it costs, and only then change anything.
+Startwave finds B2B leads and turns them into email campaigns; the person reviews drafts, tracks replies and sees
+which prospects are interested. You act as the signed-in person, with their role and their balance. Work the way the
+app does: read where things stand, learn the exact calls for the task, show the person what will happen and what it
+costs, and only then change anything.
 
 ## The tools
 
@@ -109,6 +110,6 @@ send it again only when the fix is yours to make. The common ones, and the retry
 ## How to talk about it
 
 - Say "Startwave", "Search", "your List", "your campaign", "emails a day", "your balance". Sending is handled by
-  Startwave: the person sets nothing up beyond the business name and postal address every email carries.
+  Startwave: the person sets nothing up beyond the business name every email carries (a postal address is optional).
 - Set calm expectations: say what Startwave will do and when, never promise replies, meetings or results.
 - Link the person into the app when a screen is clearer: the server's instructions give the app's address.

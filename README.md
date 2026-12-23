@@ -1,7 +1,8 @@
 # Startwave
 
-Startwave finds people and companies, writes emails, runs email campaigns and works the replies. This plugin brings
-it into your chat:
+Find B2B leads and turn them into email campaigns. Review drafts, track replies and see which prospects are
+interested. This plugin brings Startwave's sales prospecting, B2B lead generation, email outreach, campaign management
+and reply tracking into your chat:
 
 - **Startwave's server** (`https://api.startwave.io/mcp`): your tool signs in to Startwave in your browser, with no key
   to paste, and then works as you, with your permissions.
@@ -28,8 +29,9 @@ Ask in your own words, for example: "Set up Startwave for my business. Propose w
 emails. Check with me before anything launches, sends or costs money." Run `/startwave:startwave` to load the skill
 yourself.
 
-Your tool uses Startwave as you: anything you can do in Startwave, it can do, except add to your balance, make keys
-or change who has access. Disconnect it any time in Startwave, under Settings, then Connected tools.
+Your tool uses Startwave as you: anything you can do in Startwave, it can do, except add funds, save cards or change
+automatic top-up (those stay in the Startwave app), make keys or change who has access. Disconnect it any time in
+Startwave, under Settings, then Connected tools.
 
 ## What it runs and sends
 
@@ -45,18 +47,18 @@ https://startwave.io/terms.html.
   only from publicly available sources on the open web, which Startwave collects and hosts itself (no data bought or
   licensed from other companies), and email addresses are checked before they are offered.
 - **Why Startwave may hold it (legal basis):** it is used only so businesses can find and contact people about their
-  work (business-to-business outreach), never for consumer marketing. Startwave relies on its and its customers'
-  legitimate interests in business-to-business communication (for people in the EU and UK, Article 6(1)(f) of the
-  GDPR), and anyone can object at any time. Startwave is registered as a data broker in California.
-- **How a listed person gets removed:** anyone can take down their public page at https://startwave.io/remove, or
-  write to joe@startwave.io to see, correct or delete what Startwave holds about them. A minimal record of the request
-  is kept so they are not added back.
+  work (business-to-business outreach). Startwave relies on its and its customers' legitimate interests in
+  business-to-business communication (for people in the EU and UK, Article 6(1)(f) of the GDPR), and anyone can
+  object at any time. Startwave is registered as a data broker in California.
+- **How a listed person gets removed:** removing a public page and removing the data are two different requests.
+  Anyone can remove their public page at https://startwave.io/remove. To see, correct or delete what Startwave holds
+  about them, and have Startwave stop offering it, they write to joe@startwave.io. Startwave keeps a minimal record of
+  the request so they are not added back.
 - **How opt-outs are honoured:** every campaign email names the sender's business and ends with a line saying how to
-  opt out: reply "stop", "unsubscribe" or "remove me". Each opt-out
-  is recorded automatically on the workspace's suppression list, which only grows: unsubscribed and suppressed contacts
-  are skipped, so an opted-out address is never emailed again by that workspace, even if it is imported again.
-  Bounces and complaints are recorded and skipped the same way. A person can also write to joe@startwave.io to opt
-  out or to ask which workspace contacted them.
+  opt out: reply "stop", "unsubscribe" or "remove me". Each opt-out is recorded automatically on the sending
+  workspace's suppression list, which only grows: an opted-out address is never emailed again by that workspace, even
+  if it is imported again. Bounces and complaints are recorded so that undeliverable or unwanted addresses are not
+  contacted again. A person can also write to joe@startwave.io to opt out or to ask which workspace contacted them.
 
 Full details: https://startwave.io/privacy.html (sections "People in Startwave's business data" and "People who
 receive Startwave email").
