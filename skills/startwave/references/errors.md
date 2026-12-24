@@ -9,7 +9,7 @@ same request later), Startwave (it is told), or nobody.
 
 - **Reads** (GET) can be sent again at any time.
 - **Changes** carry one `idempotency_key` each (a new UUID per change; through the API, the `Idempotency-Key`
-  header). After a timeout, a lost answer or a 5xx, send the same change again with the same key: Startwave finds the
+  header). After a timeout, a lost answer, or a 5xx, send the same change again with the same key: Startwave finds the
   first answer and does nothing twice.
 - Never send an uncertain change again with a new key. Read the thing first (the campaign, the run, the data job, the
   balance) to see whether the first one happened.
@@ -23,7 +23,7 @@ same request later), Startwave (it is told), or nobody.
 | 401 (any) | The sign-in or key is no longer good | Ask the person to sign in to Startwave again in their tool, or to make a new key |
 | 403 `owner_required`, `operator_required` | The person's role cannot do this (member < operator < owner) | Tell them; an owner of the workspace can do it or change their role |
 | 403 `tool_sign_in_only` | Only the person can do this, in the app | Point them to the app: API keys, connected tools, switching workspace, members |
-| 403 `tool_app_only` | Adding funds, cards and automatic top-up are done in the Startwave app | Tell the person: a workspace owner adds funds in Settings, then Balance & usage (cards: Payment). Never try another way |
+| 403 `tool_app_only` | Adding funds, cards, and automatic top-up are done in the Startwave app | Tell the person: a workspace owner adds funds in Settings, then Balance & usage (cards: Payment). Never try another way |
 | 403 `api_scope_required` | The key lacks a permission | `error.details.required_scopes` names it; the owner changes the key's permissions in Settings |
 | 404 `route_unknown` | Not a route a tool may call | `startwave_read_api` lists the real ones |
 | 409 `revision_conflict` | It changed since you read it | Read it again and send the current revision |

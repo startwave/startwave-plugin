@@ -14,7 +14,7 @@ of a call, read its guide topic (`startwave_guide`) or the route itself (`startw
 ## Find people with Search
 
 Search is Startwave's research agent. It takes the person's words and nothing else, drafts criteria, finds a sample,
-then builds the whole audience. Every Search run is a List from its first message. Starting, sampling, answering and
+then builds the whole audience. Every Search run is a List from its first message. Starting, sampling, answering, and
 building spend Compute, so ask first. Search needs the workspace owner's role.
 
 1. Ask the person who they want, in their words: role, kind of company, market, size, and any signal. Send those words
@@ -39,7 +39,7 @@ A campaign's Search finds only people with a business email.
 
 1. `GET /v1/schema` names every filter and its values. `POST /v1/search` with `filters` is free and shows people with
    their contact details hidden. `POST /v1/search/count` counts first.
-2. Unlocking spends: `POST /v1/data-jobs` with `kind: unlock`, a scope, `max_records` and a `purchase` with
+2. Unlocking spends: `POST /v1/data-jobs` with `kind: unlock`, a scope, `max_records`, and a `purchase` with
    `max_amount_micros`. Quote it and ask the person first. Contacts the workspace already owns are free.
 3. Poll `GET /v1/data-jobs/{id}`, then read `GET /v1/data-jobs/{id}/results`.
 Topic `people` has the exact bodies.
