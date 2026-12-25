@@ -66,7 +66,8 @@ you have read it back.
 - The balance: `available_micros` on `GET /v1/billing/data-balance`; free credit counts.
 - One email's price: `price_micros` on `GET /v1/sending/target`. Replies are free. Read prices live: a workspace can
   have its own.
-- A contact you already own is never charged again, and a person with no way to reach them is never charged.
+- People you already own are free to reuse. If you choose to refresh one, you pay only if you get a new email, phone
+  number, LinkedIn profile, or job. A person with no way to reach them is never charged.
 - A Search sample spends up to $25 of Compute. A build spends at most the `max_charge_micros` you send, and nothing
   above it. Ask the person for that number.
 - With no balance, campaigns wait and go on by themselves once the balance is added.
