@@ -34,7 +34,7 @@ same request later), Startwave (it is told), or nobody.
 | 409 `search_run_managed_by_campaign` | A running campaign builds this List itself | Nothing to do |
 | 409 `search_run_moved` | The run belongs to an earlier Search service | Build with `mode: restart` to start again from the same words (asks for a new sample) |
 | 409 `list_used_by_running_campaign` | A running campaign uses this List | Pause the campaign or take the List off it first, with the person's OK |
-| 422 `idempotency_key_required` | A write that spends or sends needs a key | Send one |
+| 422 `idempotency_key_required` | This change needs a key; nothing was done | Add `idempotency_key`, a new UUID, and send the same one if you retry |
 | 422 `invalid_request` | The body is wrong | `error.details` says where; `startwave_read_api` with `route` shows the inputs |
 | 429 (any) | Too many requests, such as `tool_rate_limited` or `api_rate_limited` | Wait the `Retry-After` seconds, then send the same request; the refused call did nothing |
 
