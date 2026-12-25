@@ -21,9 +21,9 @@ Ask in your own words, for example: "Set up Startwave for my business. Propose w
 emails. Check with me before anything launches, sends, or costs money." Run `/startwave:startwave` to load the skill
 yourself.
 
-Your tool uses Startwave as you: anything you can do in Startwave, it can do, except add funds, save cards or change
-automatic top-up (those stay in the Startwave app), make keys, or change who has access. Disconnect it any time in
-Startwave, under Settings, then Connected tools.
+Your tool can do anything you can in Startwave, except add to your balance, make keys, or change who has access. Cards
+and automatic top-up stay in the Startwave app too. Disconnect it any time in Startwave, under Settings, then Connected
+tools.
 
 ## What it runs and sends
 
