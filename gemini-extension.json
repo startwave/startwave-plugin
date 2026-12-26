@@ -1,6 +1,6 @@
 {
   "name": "startwave",
-  "version": "1.0.0+8a038d0ba1b5",
+  "version": "1.0.0+3625ac3ba01e",
   "description": "Find B2B leads and turn them into email campaigns. Review drafts, track replies, and see which prospects are interested. Sales prospecting and email outreach from your chat: adds Startwave's server (browser sign-in, no key) and the Startwave skill.",
   "mcpServers": {
     "startwave": {

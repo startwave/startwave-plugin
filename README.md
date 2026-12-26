@@ -37,7 +37,7 @@ https://startwave.io/terms.html.
 - **Where the data comes from:** Startwave's business data holds professional information about people in their
   working roles (name, job title, employer, work email, work phone, professional profile, and work location). It comes
   only from publicly available sources on the open web, which Startwave collects and hosts itself (no data bought or
-  licensed from other companies), and email addresses are checked before they are offered.
+  licensed from other companies). Work emails are marked when verified and checked before your first send.
 - **Why Startwave may hold it (legal basis):** it is used only so businesses can find and contact people about their
   work (business-to-business outreach). Startwave relies on its and its customers' legitimate interests in
   business-to-business communication (for people in the EU and UK, Article 6(1)(f) of the GDPR), and anyone can
